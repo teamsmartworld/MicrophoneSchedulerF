@@ -20,9 +20,9 @@ const NavBar = () => {
       bg={currentTheme}
       data-bs-theme={currentTheme}
       sticky="top"
-      style={{ width: '101%' }}
+      style={{ width: '101%', backgroundColor: '#0A1C2E', color: '#FFC012' }}
     >
-      <Navbar.Brand as={Link} to="/home" style={{ marginLeft: '20px' }}>
+      <Navbar.Brand as={Link} to="/home" style={{ marginLeft: '20px', color: '#FFC012' }}>
         <img
           src="../src/assets/Med-namn-transparent.png"
           alt="Logo"
@@ -30,7 +30,7 @@ const NavBar = () => {
         />
       </Navbar.Brand>
       
-      <Navbar.Brand as={Link}>
+      <Navbar.Brand as={Link} style={{ color: '#FFC012' }}>
         <img
           src={getLanguageFlag()}
           onClick={toggleLanguage}
@@ -47,17 +47,17 @@ const NavBar = () => {
       
       <Navbar.Toggle aria-controls="basic-navbar-nav" />
       <Navbar.Collapse id="basic-navbar-nav">
-        <Nav className="ms-auto" style={{ marginRight: '20px' }}>
-          <Navbar.Brand as={Link} to="/about" style={{ marginLeft: '20px' }}>
+        <Nav className="ms-auto" style={{ marginRight: '20px', color: '#FFC012' }}>
+          <Navbar.Brand as={Link} to="/about" style={{ marginLeft: '20px', color: '#FFC012' }}>
             {t('about')}
           </Navbar.Brand>
           
           {!isAuthenticated() ? (
             <>
-              <Nav.Link as={Link} to="/register">
+              <Nav.Link as={Link} to="/register" style={{ color: '#FFC012' }}>
                 {t('register')}
               </Nav.Link>
-              <Nav.Link as={Link} to="/login">
+              <Nav.Link as={Link} to="/login" style={{ color: '#FFC012' }}>
                 {t('login')}
               </Nav.Link>
             </>

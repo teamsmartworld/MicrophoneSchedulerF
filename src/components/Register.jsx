@@ -54,7 +54,7 @@ const Register = () => {
   return (
     <div
       style={{
-        backgroundImage: bgColor,
+        backgroundColor: '#0A1C2E',
         width: "100vw",
         height: "100%",
         overflow: "hidden",
