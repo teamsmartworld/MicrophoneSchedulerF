@@ -2,22 +2,22 @@ import { StrictMode } from "react";
 import { createRoot } from "react-dom/client";
 import "bootstrap/dist/css/bootstrap.css";
 import "./index.css";
-import Home from "./Home.jsx";
+import Home from "./pages/Home.jsx";
 import { BrowserRouter, Routes, Route } from "react-router-dom";
-import { GlobalProvider } from "./components/context.jsx";
+import { ThemeProvider } from "./hooks/useTheme.jsx";
 import { CookiesProvider } from "react-cookie";
-import NavBar from "./components/NavBar.jsx";
-import LogIn from "./components/LogIn.jsx";
-import UserService from "./components/userService.jsx";
+import NavBar from "./components/layout/NavBar.jsx";
+import LogIn from "./pages/LogIn.jsx";
+import UserService from "./components/UserService.jsx";
 import Register from "./components/Register.jsx";
-import Dashboard from "./components/Dashboard.jsx";
+import Dashboard from "./components/layout/Dashboard.jsx";
 import ActorScenes from "./components/ActorScenes.jsx";
 import Footer from "./components/Footer.jsx";
 import About from "./components/About.jsx";
 
 createRoot(document.getElementById("root")).render(
   <BrowserRouter>
-    <GlobalProvider>
+    <ThemeProvider>
       <CookiesProvider>
         <NavBar/>
         <Routes>
@@ -32,6 +32,6 @@ createRoot(document.getElementById("root")).render(
         </Routes>
         {/*<Footer />*/}
       </CookiesProvider>
-    </GlobalProvider>
+    </ThemeProvider>
   </BrowserRouter>
 );
