@@ -4,16 +4,17 @@
     position: fixed;
     top: 6rem;
     right: 2rem;
-    background: transparent;
+    background: #0A1C2E;
     border-color: transparent;
-    color: hsl(206, 46%, 65%);
+    color: #FFC012;
 }
 
 .aside{
     display: flex;
-    background: gray;
-    padding: "16px";
-    border-right: "1px solid #ddd";
+    background-color: #0A1C2E;
+    color: #FFC012;
+    padding: 16px;
+    border-right: 1px solid #ddd;
     transition: 250ms;
 }
 

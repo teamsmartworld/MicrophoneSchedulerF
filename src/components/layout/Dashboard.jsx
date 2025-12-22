@@ -82,14 +82,14 @@ const Dashboard = () => {
       </button>
       
       <aside className={`aside ${open ? 'aside-open' : 'aside-closed'}`}>
-        <Nav style={{ height: '100%', background: theme.dashboardBackground }}>
+        <Nav style={{ height: '100%', backgroundColor: '#0A1C2E', color: '#FFC012' }}>
           <ul style={{ listStyle: 'none', padding: 10 }}>
             {navigationItems.map(item => 
               canAccessItem(item.roles) && (
                 <li key={item.key}>
                   <button
                     className="btn btn-outline-primary w-100 mb-2"
-                    style={{ color: theme.text }}
+                    style={{ color: '#FFC012', borderColor: '#FFC012' }}
                     onClick={() => navigate(item.path)}
                   >
                     {item.label}

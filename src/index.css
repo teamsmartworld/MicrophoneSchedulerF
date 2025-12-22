@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+body {
+  margin: 0;
+  background-color: #0A1C2E;
+  color: #FFC012;
+  font-family: 'Poppins', system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+}
+
+a,
+.nav-link,
+.navbar-brand,
+button,
+input,
+textarea {
+  color: #FFC012;
+  font-family: inherit;
+}
+
+a:hover,
+.nav-link:hover,
+.navbar-brand:hover {
+  color: #FFC012;
+}
+
