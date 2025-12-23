@@ -93,7 +93,6 @@ Serves the built app locally with Vite’s preview server.
 ---
 
 ## Application Architecture
-
 ### Entry Point & Providers
 
 - **File**: `src/main.jsx`
